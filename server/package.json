@@ -1,0 +1,45 @@
+{
+  "name": "univens",
+  "version": "1.0.0",
+  "description": "Microservice",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "nodemon app.js",
+    "build:css": "npx @tailwindcss/cli -i ./public/style/input.css -o ./public/style/output.css --watch"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Sarangkale66/Univens-Backend.git"
+  },
+  "author": "sarang, vedant, prajwal, purva, univens_group",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Sarangkale66/Univens-Backend/issues"
+  },
+  "homepage": "https://github.com/Sarangkale66/Univens-Backend#readme",
+  "dependencies": {
+    "@aws-sdk/client-s3": "^3.712.0",
+    "@aws-sdk/lib-storage": "^3.712.0",
+    "@aws-sdk/s3-request-presigner": "^3.712.0",
+    "@tailwindcss/cli": "^4.0.9",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "ejs": "^3.1.10",
+    "express": "^4.21.2",
+    "joi": "^17.13.3",
+    "mongoose": "^8.9.5",
+    "multer": "^1.4.5-lts.1",
+    "nodemailer": "^6.9.16",
+    "nodemon": "^3.1.14",
+    "resend": "^6.9.3",
+    "uuid": "^11.0.5",
+    "xlsx": "^0.18.5"
+  },
+  "devDependencies": {
+    "autoprefixer": "^10.4.20",
+    "postcss": "^8.5.3",
+    "tailwindcss": "^4.0.9"
+  }
+}
